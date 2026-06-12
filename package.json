@@ -1,0 +1,16 @@
+{
+  "name": "afiacloud-gatsby-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "gatsby": "^5.13.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  }
+}
